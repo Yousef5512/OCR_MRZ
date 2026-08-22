@@ -11,9 +11,7 @@ runs/
 *.pt
 !runs/detect/train/weights/best.pt
 
-# Datasets (Do not upload large image datasets to GitHub)
-dataset/
-data/
+
 
 # Outputs
 output/
